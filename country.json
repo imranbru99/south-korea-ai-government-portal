@@ -1,0 +1,1185 @@
+{
+  "name": "South Korea",
+  "slug": "south-korea",
+  "iso2": "KR",
+  "accent": "#CD2E3A",
+  "capital": "Seoul",
+  "officialName": "Republic of Korea",
+  "tagline": "Government24, NHIS and the State Council in Seoul",
+  "population": "≈51.5 million",
+  "departmentsOnline": 19,
+  "languages": [
+    "Korean"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Follows the State Council ministries based in Seoul and Sejong",
+    "Uses Government24, NHIS, HomeTax, HiKorea and NEIS",
+    "Routes by metropolitan city or province, then si/gun/gu and dong"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "economy",
+    "science",
+    "foreign",
+    "unification"
+  ],
+  "nationalFocus": "Government24 extracts, National Health Insurance Service cover, and HomeTax filings under the Lee Jae Myung administration.",
+  "geo": {
+    "levels": [
+      "Province or metropolitan city",
+      "Si, gun or gu",
+      "Eup, myeon or dong"
+    ],
+    "regions": [
+      {
+        "name": "Seoul",
+        "districts": [
+          {
+            "name": "Jongno-gu",
+            "areas": [
+              "Jongno",
+              "Cheongun"
+            ]
+          },
+          {
+            "name": "Gangnam-gu",
+            "areas": [
+              "Yeoksam",
+              "Daechi"
+            ]
+          },
+          {
+            "name": "Mapo-gu",
+            "areas": [
+              "Hapjeong",
+              "Sangam"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Busan",
+        "districts": [
+          {
+            "name": "Haeundae-gu",
+            "areas": [
+              "U-dong",
+              "Jwa-dong"
+            ]
+          },
+          {
+            "name": "Jung-gu",
+            "areas": [
+              "Nampo",
+              "Gwangbok"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Incheon",
+        "districts": [
+          {
+            "name": "Jung-gu",
+            "areas": [
+              "Sinpo",
+              "Yeonan"
+            ]
+          },
+          {
+            "name": "Namdong-gu",
+            "areas": [
+              "Guwol",
+              "Nonhyeon"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Daegu",
+        "districts": [
+          {
+            "name": "Jung-gu",
+            "areas": [
+              "Dongin",
+              "Seongnae"
+            ]
+          },
+          {
+            "name": "Suseong-gu",
+            "areas": [
+              "Beomeo",
+              "Manchon"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Daejeon",
+        "districts": [
+          {
+            "name": "Seo-gu",
+            "areas": [
+              "Dunsan",
+              "Wolpyeong"
+            ]
+          },
+          {
+            "name": "Yuseong-gu",
+            "areas": [
+              "Bongmyeong",
+              "Noeun"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gwangju",
+        "districts": [
+          {
+            "name": "Dong-gu",
+            "areas": [
+              "Chungjang",
+              "Hakdong"
+            ]
+          },
+          {
+            "name": "Buk-gu",
+            "areas": [
+              "Yongbong",
+              "Munheung"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ulsan",
+        "districts": [
+          {
+            "name": "Nam-gu",
+            "areas": [
+              "Dal-dong",
+              "Samsan"
+            ]
+          },
+          {
+            "name": "Ulju-gun",
+            "areas": [
+              "Onsan",
+              "Eonyang"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sejong",
+        "districts": [
+          {
+            "name": "Sejong",
+            "areas": [
+              "Hannuri",
+              "Dodam",
+              "Areum"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gyeonggi-do",
+        "districts": [
+          {
+            "name": "Suwon",
+            "areas": [
+              "Ingye",
+              "Yeongtong"
+            ]
+          },
+          {
+            "name": "Seongnam",
+            "areas": [
+              "Bundang",
+              "Sujeong"
+            ]
+          },
+          {
+            "name": "Goyang",
+            "areas": [
+              "Ilsan",
+              "Deogyang"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gangwon-do",
+        "districts": [
+          {
+            "name": "Chuncheon",
+            "areas": [
+              "Yaksamyeong",
+              "Toegye"
+            ]
+          },
+          {
+            "name": "Gangneung",
+            "areas": [
+              "Gyodong",
+              "Okcheon"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jeju",
+        "districts": [
+          {
+            "name": "Jeju-si",
+            "areas": [
+              "Yeon-dong",
+              "Ido"
+            ]
+          },
+          {
+            "name": "Seogwipo-si",
+            "areas": [
+              "Jungmun",
+              "Seohong"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president is head of state and government, appoints the prime minister with National Assembly consent, and chairs the State Council.",
+  "executive": "Checked 2 December 2026: Lee Jae Myung has been president since 4 June 2025. Han Seong-sook has been prime minister since 1 July 2026. The State Council meets in Seoul.",
+  "repoDescription": "Citizen desk for South Korea following the State Council under President Lee Jae Myung and Prime Minister Han Seong-sook, including NHIS, Government24 and the education and health ministries. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.gov.kr/",
+    "https://www.nhis.or.kr/",
+    "https://www.president.go.kr/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health and Welfare",
+      "icon": "HeartPulse",
+      "description": "The health and welfare ministry oversees the National Health Insurance Service, long-term care, and disease control with the Korea Disease Control and Prevention Agency.",
+      "services": [
+        {
+          "name": "NHIS eligibility check",
+          "description": "Check National Health Insurance Service eligibility and the clinic copayment."
+        },
+        {
+          "name": "National health checkup",
+          "description": "Book the NHIS general health checkup for the year."
+        },
+        {
+          "name": "Long-term care grade",
+          "description": "Apply for a long-term care grade for an older resident."
+        }
+      ],
+      "commonIssues": [
+        "NHIS eligibility check does not show the applicant in South Korea",
+        "National health checkup was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Health and Welfare record"
+      ],
+      "documentTips": [
+        "Start NHIS eligibility check only after the identity document matches the spelling held by Ministry of Health and Welfare.",
+        "Keep the receipt for National health checkup; local counters in South Korea ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NHIS eligibility check",
+          "steps": [
+            {
+              "title": "Confirm NHIS eligibility check",
+              "body": "Check that Ministry of Health and Welfare is the body that accepts NHIS eligibility check for a resident of South Korea, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for NHIS eligibility check. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit NHIS eligibility check and save the reference number. Use it if you later ask about Long-term care grade."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The education ministry sets the curriculum, runs the CSAT (Suneung) with the Korea Institute for Curriculum and Evaluation, and oversees NEIS school records.",
+      "services": [
+        {
+          "name": "NEIS school record",
+          "description": "Request a school-life record through NEIS for a transfer or graduation file."
+        },
+        {
+          "name": "CSAT registration",
+          "description": "Register for the College Scholastic Ability Test through the announced education-office window."
+        },
+        {
+          "name": "University admission file",
+          "description": "Assemble the admission file a Korean university asks for from NEIS and the CSAT."
+        }
+      ],
+      "commonIssues": [
+        "NEIS school record does not show the applicant in South Korea",
+        "CSAT registration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Education record"
+      ],
+      "documentTips": [
+        "Start NEIS school record only after the identity document matches the spelling held by Ministry of Education.",
+        "Keep the receipt for CSAT registration; local counters in South Korea ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NEIS school record",
+          "steps": [
+            {
+              "title": "Confirm NEIS school record",
+              "body": "Check that Ministry of Education is the body that accepts NEIS school record for a resident of South Korea, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for NEIS school record. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit NEIS school record and save the reference number. Use it if you later ask about University admission file."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "economy",
+      "name": "Ministry of Economy and Finance",
+      "icon": "Banknote",
+      "description": "Budget, treasury and national tax policy sit here. The National Tax Service runs HomeTax for filing and payment.",
+      "services": [
+        {
+          "name": "HomeTax return",
+          "description": "File a national tax return on the National Tax Service HomeTax service."
+        },
+        {
+          "name": "Tax payment certificate",
+          "description": "Download a tax payment certificate from HomeTax."
+        },
+        {
+          "name": "Customs duty query",
+          "description": "Ask the Korea Customs Service which duty applies to an import."
+        }
+      ],
+      "commonIssues": [
+        "HomeTax return does not show the applicant in South Korea",
+        "Tax payment certificate was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Economy and Finance record"
+      ],
+      "documentTips": [
+        "Start HomeTax return only after the identity document matches the spelling held by Ministry of Economy and Finance.",
+        "Keep the receipt for Tax payment certificate; local counters in South Korea ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File HomeTax return",
+          "steps": [
+            {
+              "title": "Confirm HomeTax return",
+              "body": "Check that Ministry of Economy and Finance is the body that accepts HomeTax return for a resident of South Korea, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for HomeTax return. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit HomeTax return and save the reference number. Use it if you later ask about Customs duty query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science",
+      "name": "Ministry of Science and ICT",
+      "icon": "Radio",
+      "description": "Science policy, telecommunications and digital government infrastructure, including identity used on Government24, are coordinated here.",
+      "services": [
+        {
+          "name": "Government24 extract",
+          "description": "Order a resident registration extract on Government24."
+        },
+        {
+          "name": "Digital signature",
+          "description": "Issue a joint certificate or simple authentication used by Korean public sites."
+        },
+        {
+          "name": "ICT research call",
+          "description": "Find a ministry research call for an institute or firm."
+        }
+      ],
+      "commonIssues": [
+        "Government24 extract does not show the applicant in South Korea",
+        "Digital signature was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Science and ICT record"
+      ],
+      "documentTips": [
+        "Start Government24 extract only after the identity document matches the spelling held by Ministry of Science and ICT.",
+        "Keep the receipt for Digital signature; local counters in South Korea ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Government24 extract",
+          "steps": [
+            {
+              "title": "Confirm Government24 extract",
+              "body": "Check that Ministry of Science and ICT is the body that accepts Government24 extract for a resident of South Korea, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Government24 extract. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Government24 extract and save the reference number. Use it if you later ask about ICT research call."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs",
+      "icon": "Globe",
+      "description": "Diplomacy and consular protection are this ministry's work. Passports are issued through the diplomatic and local passport offices it supervises.",
+      "services": [
+        {
+          "name": "Passport application",
+          "description": "Apply for a Republic of Korea passport at a passport office or consulate."
+        },
+        {
+          "name": "Consular assistance",
+          "description": "Contact a Korean mission abroad in an emergency."
+        },
+        {
+          "name": "Apostille",
+          "description": "Ask for an apostille on a Korean public document for use abroad."
+        }
+      ],
+      "commonIssues": [
+        "Passport application does not show the applicant in South Korea",
+        "Consular assistance was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Foreign Affairs record"
+      ],
+      "documentTips": [
+        "Start Passport application only after the identity document matches the spelling held by Ministry of Foreign Affairs.",
+        "Keep the receipt for Consular assistance; local counters in South Korea ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Passport application",
+          "steps": [
+            {
+              "title": "Confirm Passport application",
+              "body": "Check that Ministry of Foreign Affairs is the body that accepts Passport application for a resident of South Korea, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Passport application. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Passport application and save the reference number. Use it if you later ask about Apostille."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "unification",
+      "name": "Ministry of Unification",
+      "icon": "Landmark",
+      "description": "Inter-Korean policy, humanitarian contacts and settlement support for people arriving from the North sit with the unification ministry.",
+      "services": [
+        {
+          "name": "Settlement support enquiry",
+          "description": "Ask about settlement support for a resident who arrived from North Korea."
+        },
+        {
+          "name": "Humanitarian contact request",
+          "description": "Ask the ministry how a humanitarian contact request is filed."
+        },
+        {
+          "name": "Inter-Korean project notice",
+          "description": "Read a notice on an approved inter-Korean humanitarian project."
+        }
+      ],
+      "commonIssues": [
+        "Settlement support enquiry does not show the applicant in South Korea",
+        "Humanitarian contact request was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Unification record"
+      ],
+      "documentTips": [
+        "Start Settlement support enquiry only after the identity document matches the spelling held by Ministry of Unification.",
+        "Keep the receipt for Humanitarian contact request; local counters in South Korea ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Settlement support enquiry",
+          "steps": [
+            {
+              "title": "Confirm Settlement support enquiry",
+              "body": "Check that Ministry of Unification is the body that accepts Settlement support enquiry for a resident of South Korea, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Settlement support enquiry. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Settlement support enquiry and save the reference number. Use it if you later ask about Inter-Korean project notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice",
+      "icon": "Scale",
+      "description": "Prosecution policy, corrections and immigration (HiKorea and the Korea Immigration Service) sit with the justice ministry.",
+      "services": [
+        {
+          "name": "HiKorea residence filing",
+          "description": "File a stay extension or alien registration step on HiKorea."
+        },
+        {
+          "name": "K-ETA check",
+          "description": "Check whether a visitor needs a K-ETA before travel."
+        },
+        {
+          "name": "Criminal record certificate",
+          "description": "Request a criminal record certificate for a visa or job."
+        }
+      ],
+      "commonIssues": [
+        "HiKorea residence filing does not show the applicant in South Korea",
+        "K-ETA check was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Justice record"
+      ],
+      "documentTips": [
+        "Start HiKorea residence filing only after the identity document matches the spelling held by Ministry of Justice.",
+        "Keep the receipt for K-ETA check; local counters in South Korea ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File HiKorea residence filing",
+          "steps": [
+            {
+              "title": "Confirm HiKorea residence filing",
+              "body": "Check that Ministry of Justice is the body that accepts HiKorea residence filing for a resident of South Korea, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for HiKorea residence filing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit HiKorea residence filing and save the reference number. Use it if you later ask about Criminal record certificate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defence",
+      "name": "Ministry of National Defense",
+      "icon": "Shield",
+      "description": "The ministry directs the armed forces, conscription administration and defence policy.",
+      "services": [
+        {
+          "name": "Military service status",
+          "description": "Check conscription status with the Military Manpower Administration."
+        },
+        {
+          "name": "Service certificate",
+          "description": "Request a certificate of military service for employment."
+        },
+        {
+          "name": "Defence industry licence query",
+          "description": "Ask which export licence a defence-related item needs."
+        }
+      ],
+      "commonIssues": [
+        "Military service status does not show the applicant in South Korea",
+        "Service certificate was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of National Defense record"
+      ],
+      "documentTips": [
+        "Start Military service status only after the identity document matches the spelling held by Ministry of National Defense.",
+        "Keep the receipt for Service certificate; local counters in South Korea ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Military service status",
+          "steps": [
+            {
+              "title": "Confirm Military service status",
+              "body": "Check that Ministry of National Defense is the body that accepts Military service status for a resident of South Korea, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Military service status. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Military service status and save the reference number. Use it if you later ask about Defence industry licence query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of the Interior and Safety",
+      "icon": "Shield",
+      "description": "Resident registration, local administration, disaster and safety policy, and the police framework are coordinated by this ministry.",
+      "services": [
+        {
+          "name": "Resident registration copy",
+          "description": "Request a resident registration copy at a community centre or on Government24."
+        },
+        {
+          "name": "Disaster alert",
+          "description": "Read a ministry or local safety alert for a si, gun or gu."
+        },
+        {
+          "name": "Local-election roll query",
+          "description": "Ask how a name is added to the electoral roll."
+        }
+      ],
+      "commonIssues": [
+        "Resident registration copy does not show the applicant in South Korea",
+        "Disaster alert was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of the Interior and Safety record"
+      ],
+      "documentTips": [
+        "Start Resident registration copy only after the identity document matches the spelling held by Ministry of the Interior and Safety.",
+        "Keep the receipt for Disaster alert; local counters in South Korea ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Resident registration copy",
+          "steps": [
+            {
+              "title": "Confirm Resident registration copy",
+              "body": "Check that Ministry of the Interior and Safety is the body that accepts Resident registration copy for a resident of South Korea, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Resident registration copy. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Resident registration copy and save the reference number. Use it if you later ask about Local-election roll query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "culture",
+      "name": "Ministry of Culture, Sports and Tourism",
+      "icon": "Landmark",
+      "description": "Culture, sport, tourism and the cultural-heritage process are this ministry's field.",
+      "services": [
+        {
+          "name": "Heritage alteration permit",
+          "description": "Apply before altering a designated cultural heritage site."
+        },
+        {
+          "name": "Tourism business registration",
+          "description": "Register a tourism business the ministry regulates."
+        },
+        {
+          "name": "Sport grant",
+          "description": "Apply to a national sport grant published by the ministry."
+        }
+      ],
+      "commonIssues": [
+        "Heritage alteration permit does not show the applicant in South Korea",
+        "Tourism business registration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Culture, Sports and Tourism record"
+      ],
+      "documentTips": [
+        "Start Heritage alteration permit only after the identity document matches the spelling held by Ministry of Culture, Sports and Tourism.",
+        "Keep the receipt for Tourism business registration; local counters in South Korea ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Heritage alteration permit",
+          "steps": [
+            {
+              "title": "Confirm Heritage alteration permit",
+              "body": "Check that Ministry of Culture, Sports and Tourism is the body that accepts Heritage alteration permit for a resident of South Korea, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Heritage alteration permit. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Heritage alteration permit and save the reference number. Use it if you later ask about Sport grant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture, Food and Rural Affairs",
+      "icon": "Wheat",
+      "description": "Farm policy, food safety at the farm gate and rural development are handled here, with the ministry's agencies.",
+      "services": [
+        {
+          "name": "Direct farm payment",
+          "description": "Apply for a public-benefit direct payment for a farm."
+        },
+        {
+          "name": "Quarantine certificate",
+          "description": "Obtain an animal or plant quarantine certificate for an import."
+        },
+        {
+          "name": "Farm business registration",
+          "description": "Register a farm business so payments can be assessed."
+        }
+      ],
+      "commonIssues": [
+        "Direct farm payment does not show the applicant in South Korea",
+        "Quarantine certificate was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Agriculture, Food and Rural Affairs record"
+      ],
+      "documentTips": [
+        "Start Direct farm payment only after the identity document matches the spelling held by Ministry of Agriculture, Food and Rural Affairs.",
+        "Keep the receipt for Quarantine certificate; local counters in South Korea ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Direct farm payment",
+          "steps": [
+            {
+              "title": "Confirm Direct farm payment",
+              "body": "Check that Ministry of Agriculture, Food and Rural Affairs is the body that accepts Direct farm payment for a resident of South Korea, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Direct farm payment. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Direct farm payment and save the reference number. Use it if you later ask about Farm business registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "trade",
+      "name": "Ministry of Trade, Industry and Energy",
+      "icon": "Factory",
+      "description": "Industry, energy and trade policy, including export controls and energy projects, sit with this ministry.",
+      "services": [
+        {
+          "name": "Export control query",
+          "description": "Ask whether a product needs a strategic-item export licence."
+        },
+        {
+          "name": "Energy project permit",
+          "description": "Ask which permit a generation or grid project needs."
+        },
+        {
+          "name": "KOTRA trade introduction",
+          "description": "Ask KOTRA for an export introduction under the ministry's trade work."
+        }
+      ],
+      "commonIssues": [
+        "Export control query does not show the applicant in South Korea",
+        "Energy project permit was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Trade, Industry and Energy record"
+      ],
+      "documentTips": [
+        "Start Export control query only after the identity document matches the spelling held by Ministry of Trade, Industry and Energy.",
+        "Keep the receipt for Energy project permit; local counters in South Korea ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Export control query",
+          "steps": [
+            {
+              "title": "Confirm Export control query",
+              "body": "Check that Ministry of Trade, Industry and Energy is the body that accepts Export control query for a resident of South Korea, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Export control query. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Export control query and save the reference number. Use it if you later ask about KOTRA trade introduction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "environment",
+      "name": "Ministry of Environment",
+      "icon": "Trees",
+      "description": "Environmental impact assessment, waste and chemical control are this ministry's mandate.",
+      "services": [
+        {
+          "name": "EIA filing",
+          "description": "File an environmental impact assessment for a project that meets the threshold."
+        },
+        {
+          "name": "Waste business licence",
+          "description": "Apply for a waste-treatment business licence."
+        },
+        {
+          "name": "Chemical registration",
+          "description": "Register a chemical under the ministry's chemical control rules."
+        }
+      ],
+      "commonIssues": [
+        "EIA filing does not show the applicant in South Korea",
+        "Waste business licence was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Environment record"
+      ],
+      "documentTips": [
+        "Start EIA filing only after the identity document matches the spelling held by Ministry of Environment.",
+        "Keep the receipt for Waste business licence; local counters in South Korea ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File EIA filing",
+          "steps": [
+            {
+              "title": "Confirm EIA filing",
+              "body": "Check that Ministry of Environment is the body that accepts EIA filing for a resident of South Korea, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for EIA filing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit EIA filing and save the reference number. Use it if you later ask about Chemical registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour",
+      "name": "Ministry of Employment and Labor",
+      "icon": "Briefcase",
+      "description": "Employment insurance, industrial accident compensation and labour standards are supervised here. Work24 and COMWEL are the service arms.",
+      "services": [
+        {
+          "name": "Employment insurance claim",
+          "description": "Claim unemployment benefits through employment insurance."
+        },
+        {
+          "name": "Industrial accident claim",
+          "description": "File an industrial-accident claim with the Korea Workers' Compensation and Welfare Service."
+        },
+        {
+          "name": "Wage complaint",
+          "description": "Lodge an unpaid-wage complaint with a labour office."
+        }
+      ],
+      "commonIssues": [
+        "Employment insurance claim does not show the applicant in South Korea",
+        "Industrial accident claim was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Employment and Labor record"
+      ],
+      "documentTips": [
+        "Start Employment insurance claim only after the identity document matches the spelling held by Ministry of Employment and Labor.",
+        "Keep the receipt for Industrial accident claim; local counters in South Korea ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Employment insurance claim",
+          "steps": [
+            {
+              "title": "Confirm Employment insurance claim",
+              "body": "Check that Ministry of Employment and Labor is the body that accepts Employment insurance claim for a resident of South Korea, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Employment insurance claim. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Employment insurance claim and save the reference number. Use it if you later ask about Wage complaint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gender",
+      "name": "Ministry of Gender Equality and Family",
+      "icon": "Users",
+      "description": "Family policy, gender-equality programmes and youth protection in the family field are this ministry's work.",
+      "services": [
+        {
+          "name": "Single-parent support",
+          "description": "Apply for a single-parent family support payment."
+        },
+        {
+          "name": "Child-care leave pointer",
+          "description": "Find which office records child-care leave for a public programme."
+        },
+        {
+          "name": "Youth protection report",
+          "description": "Report a youth-protection concern to the ministry's channel."
+        }
+      ],
+      "commonIssues": [
+        "Single-parent support does not show the applicant in South Korea",
+        "Child-care leave pointer was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Gender Equality and Family record"
+      ],
+      "documentTips": [
+        "Start Single-parent support only after the identity document matches the spelling held by Ministry of Gender Equality and Family.",
+        "Keep the receipt for Child-care leave pointer; local counters in South Korea ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Single-parent support",
+          "steps": [
+            {
+              "title": "Confirm Single-parent support",
+              "body": "Check that Ministry of Gender Equality and Family is the body that accepts Single-parent support for a resident of South Korea, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Single-parent support. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Single-parent support and save the reference number. Use it if you later ask about Youth protection report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "land",
+      "name": "Ministry of Land, Infrastructure and Transport",
+      "icon": "Train",
+      "description": "Housing, cadastral and building policy, rail and roads sit with this ministry. The real-estate and building registers are used daily.",
+      "services": [
+        {
+          "name": "Building register extract",
+          "description": "Order a building-register extract for a property."
+        },
+        {
+          "name": "Real-estate transaction filing",
+          "description": "File a real-estate transaction report within the legal window."
+        },
+        {
+          "name": "KTX passenger right",
+          "description": "Raise a rail passenger claim on a KTX or other national rail service."
+        }
+      ],
+      "commonIssues": [
+        "Building register extract does not show the applicant in South Korea",
+        "Real-estate transaction filing was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Land, Infrastructure and Transport record"
+      ],
+      "documentTips": [
+        "Start Building register extract only after the identity document matches the spelling held by Ministry of Land, Infrastructure and Transport.",
+        "Keep the receipt for Real-estate transaction filing; local counters in South Korea ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Building register extract",
+          "steps": [
+            {
+              "title": "Confirm Building register extract",
+              "body": "Check that Ministry of Land, Infrastructure and Transport is the body that accepts Building register extract for a resident of South Korea, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Building register extract. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Building register extract and save the reference number. Use it if you later ask about KTX passenger right."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "oceans",
+      "name": "Ministry of Oceans and Fisheries",
+      "icon": "Anchor",
+      "description": "Fisheries, maritime safety and port policy are this ministry's field, separate from land transport.",
+      "services": [
+        {
+          "name": "Fishing licence",
+          "description": "Apply for a coastal or offshore fishing licence."
+        },
+        {
+          "name": "Seafarer certificate",
+          "description": "Renew a seafarer certificate. File it with the ministry that owns this programme."
+        },
+        {
+          "name": "Port entry notice",
+          "description": "File a vessel entry notice for a designated port."
+        }
+      ],
+      "commonIssues": [
+        "Fishing licence does not show the applicant in South Korea",
+        "Seafarer certificate was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Oceans and Fisheries record"
+      ],
+      "documentTips": [
+        "Start Fishing licence only after the identity document matches the spelling held by Ministry of Oceans and Fisheries.",
+        "Keep the receipt for Seafarer certificate; local counters in South Korea ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Fishing licence",
+          "steps": [
+            {
+              "title": "Confirm Fishing licence",
+              "body": "Check that Ministry of Oceans and Fisheries is the body that accepts Fishing licence for a resident of South Korea, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Fishing licence. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Fishing licence and save the reference number. Use it if you later ask about Port entry notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sme",
+      "name": "Ministry of SMEs and Startups",
+      "icon": "Briefcase",
+      "description": "Small and venture firms, the ministry's funds and startup visas coordination are handled here.",
+      "services": [
+        {
+          "name": "Venture confirmation",
+          "description": "Apply for venture-business confirmation."
+        },
+        {
+          "name": "SME policy fund",
+          "description": "Apply to a policy fund published for small firms."
+        },
+        {
+          "name": "Startup incubation call",
+          "description": "Enter a ministry incubation call."
+        }
+      ],
+      "commonIssues": [
+        "Venture confirmation does not show the applicant in South Korea",
+        "SME policy fund was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of SMEs and Startups record"
+      ],
+      "documentTips": [
+        "Start Venture confirmation only after the identity document matches the spelling held by Ministry of SMEs and Startups.",
+        "Keep the receipt for SME policy fund; local counters in South Korea ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Venture confirmation",
+          "steps": [
+            {
+              "title": "Confirm Venture confirmation",
+              "body": "Check that Ministry of SMEs and Startups is the body that accepts Venture confirmation for a resident of South Korea, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Venture confirmation. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Venture confirmation and save the reference number. Use it if you later ask about Startup incubation call."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "veterans",
+      "name": "Ministry of Patriots and Veterans Affairs",
+      "icon": "HandHeart",
+      "description": "Benefits for veterans and bereaved families are administered by this ministry. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Veterans benefit registration",
+          "description": "Register for a veterans benefit."
+        },
+        {
+          "name": "Bereaved-family pension",
+          "description": "Claim a bereaved-family pension."
+        },
+        {
+          "name": "Veterans hospital referral",
+          "description": "Ask for a referral to a veterans hospital."
+        }
+      ],
+      "commonIssues": [
+        "Veterans benefit registration does not show the applicant in South Korea",
+        "Bereaved-family pension was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Patriots and Veterans Affairs record"
+      ],
+      "documentTips": [
+        "Start Veterans benefit registration only after the identity document matches the spelling held by Ministry of Patriots and Veterans Affairs.",
+        "Keep the receipt for Bereaved-family pension; local counters in South Korea ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Veterans benefit registration",
+          "steps": [
+            {
+              "title": "Confirm Veterans benefit registration",
+              "body": "Check that Ministry of Patriots and Veterans Affairs is the body that accepts Veterans benefit registration for a resident of South Korea, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Veterans benefit registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Veterans benefit registration and save the reference number. Use it if you later ask about Veterans hospital referral."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
